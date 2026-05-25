@@ -1,0 +1,13 @@
+from playwright.sync_api import Page, expect
+from pages.login_page import LoginPage
+
+
+def test_successful_login(page: Page):
+    login_page = LoginPage(page)
+
+    # Act
+    login_page.navigate()
+    login_page.login("valid_user", "secure_password123")
+
+    # Assert
+    assert "login" in page.url

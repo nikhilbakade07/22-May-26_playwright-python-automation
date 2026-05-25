@@ -1,0 +1,17 @@
+# Byte-compiled / optimized files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.env
+
+# IDE settings
+.idea/
+.vscode/
+
+# Automation outputs
+reports/
+screenshots/
+.pytest_cache/
